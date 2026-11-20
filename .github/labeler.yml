@@ -1,0 +1,17 @@
+deployment:
+  - changed-files:
+      - any-glob-to-any-file: 
+          - '.github/workflows/*.yml'
+          - '!.github/workflows/labeler.yml'
+
+translation:
+  - changed-files:
+      - any-glob-to-any-file: 
+          - 'content_*.html'
+
+design:
+  - changed-files:
+      - any-glob-to-any-file: 
+          - 'assets/*.png'
+          - 'assets/*.svg'
+          - 'assets/*.jpg'
