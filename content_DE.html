@@ -39,6 +39,9 @@
     title="Geben Sie die Artikelnummer (EAN) ein."
     aria-label="Geben Sie die Artikelnummer (EAN) ein."
     required/>
+  <button id="scanEAN" onClick="startCam();">
+    <span lang="de">Artikel scannen</span>
+  </button>
   <label for="EAN">EAN</label>
   <button id="clearEAN" onClick="clearEANfield();">
     <span lang="de">Feld leeren</span>
@@ -62,5 +65,15 @@
   <script src="./retrieveJsonInformation.js"></script>
 
   </div>
+
+  <div class="overlay" id="webcamLightbox" tabindex="1">
+  <span id="webcam-close" aria-label="Schließen, Close" 
+    onClick="stopCam();">&times;</span>
+    <video id="webcamBox" autoplay 
+      style="box-shadow:0 0 12px #fff;border-radius:8px">
+    </video>
+  </div>
+
+  <script src="./webcam.js"></script>
   </body>
 </html>
